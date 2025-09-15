@@ -1,0 +1,14 @@
+D:\Test\tinhsongaytrongthang\tinhsongaytrongthang\bin\Debug\net8.0\tinhsongaytrongthang.exe
+D:\Test\tinhsongaytrongthang\tinhsongaytrongthang\bin\Debug\net8.0\tinhsongaytrongthang.deps.json
+D:\Test\tinhsongaytrongthang\tinhsongaytrongthang\bin\Debug\net8.0\tinhsongaytrongthang.runtimeconfig.json
+D:\Test\tinhsongaytrongthang\tinhsongaytrongthang\bin\Debug\net8.0\tinhsongaytrongthang.dll
+D:\Test\tinhsongaytrongthang\tinhsongaytrongthang\bin\Debug\net8.0\tinhsongaytrongthang.pdb
+D:\Test\tinhsongaytrongthang\tinhsongaytrongthang\obj\Debug\net8.0\tinhsongaytrongthang.GeneratedMSBuildEditorConfig.editorconfig
+D:\Test\tinhsongaytrongthang\tinhsongaytrongthang\obj\Debug\net8.0\tinhsongaytrongthang.AssemblyInfoInputs.cache
+D:\Test\tinhsongaytrongthang\tinhsongaytrongthang\obj\Debug\net8.0\tinhsongaytrongthang.AssemblyInfo.cs
+D:\Test\tinhsongaytrongthang\tinhsongaytrongthang\obj\Debug\net8.0\tinhsongaytrongthang.csproj.CoreCompileInputs.cache
+D:\Test\tinhsongaytrongthang\tinhsongaytrongthang\obj\Debug\net8.0\tinhsongaytrongthang.dll
+D:\Test\tinhsongaytrongthang\tinhsongaytrongthang\obj\Debug\net8.0\refint\tinhsongaytrongthang.dll
+D:\Test\tinhsongaytrongthang\tinhsongaytrongthang\obj\Debug\net8.0\tinhsongaytrongthang.pdb
+D:\Test\tinhsongaytrongthang\tinhsongaytrongthang\obj\Debug\net8.0\tinhsongaytrongthang.genruntimeconfig.cache
+D:\Test\tinhsongaytrongthang\tinhsongaytrongthang\obj\Debug\net8.0\ref\tinhsongaytrongthang.dll
